@@ -278,6 +278,7 @@ add_table(
         ("DD 009", "Training compute strategy", "Approved", "24 October 2026"),
         ("DD 010", "Database persistence architecture", "Approved", "2 November 2026"),
         ("DD 011", "Multi-page dashboard UI and UX", "Approved", "3 November 2026"),
+        ("DD 012", "Hybrid dataset strategy", "Approved", "14 November 2026"),
     ],
     [Inches(0.8), Inches(3.2), Inches(1.3), Inches(1.6)],
 )
@@ -727,6 +728,56 @@ add_labeled_paragraph(
     "The team must define a shared prediction result contract before building pages, design every empty and error state, test Arabic direction and keyboard use, and stop optional visual polish if it threatens evaluation, documentation, or rehearsal.",
 )
 
+doc.add_heading("DD 012 Hybrid Dataset Strategy", level=1)
+add_labeled_paragraph(
+    doc,
+    "Decision.",
+    "Use a hybrid dataset strategy. Twitter US Airline Sentiment is the primary English customer-support source. ArSarcasm-v2 records tagged as Modern Standard Arabic or Egyptian are the primary Arabic sources. The team will also create a separate, human-reviewed customer-feedback evaluation set and will report benchmark and customer-feedback results separately.",
+)
+add_labeled_paragraph(
+    doc,
+    "Reason.",
+    "The English source has direct Negative, Neutral, and Positive labels and represents real customer-support messages. ArSarcasm-v2 provides explicit MSA and Egyptian dialect tags with the same three sentiment classes. This combination is manageable within five weeks, while the separate evaluation set measures performance on broader support and review messages.",
+)
+doc.add_heading("Alternatives Not Selected", level=2)
+add_table(
+    doc,
+    ["Alternative", "Why it was not selected", "Consequence of skipping it"],
+    [
+        (
+            "Multilingual Amazon Reviews Corpus",
+            "The former AWS Open Data Registry entry is deprecated and no longer hosts the dataset.",
+            "The project has less English product-review coverage but no longer depends on an unavailable source.",
+        ),
+        (
+            "Generic sentiment benchmarks only",
+            "ASTD and SemEval support academic comparison but do not represent the customer-feedback domain consistently.",
+            "The project must curate and review a separate customer-feedback evaluation set.",
+        ),
+        (
+            "Customer reviews and support data only",
+            "The team has not found one verified, licence-safe source covering all three language varieties and labels.",
+            "Arabic training retains a social-media domain gap that must be measured and disclosed.",
+        ),
+        (
+            "Combine every available dataset",
+            "A broad merge would increase licence review, label conflicts, duplicate checks, and experiment time beyond the five-week schedule.",
+            "The selected training data may be smaller, but its provenance and label policy will be easier to defend and reproduce.",
+        ),
+        (
+            "Use HARD or JERD as primary Arabic review data",
+            "HARD has no explicit repository licence, while JERD has restrictive no-derivatives terms that require further legal review.",
+            "Arabic review-domain coverage is deferred unless clear permission is obtained.",
+        ),
+    ],
+    [Inches(1.65), Inches(2.65), Inches(2.6)],
+)
+add_labeled_paragraph(
+    doc,
+    "Implementation consequence.",
+    "The converted Twitter US Airline dataset card declares CC BY-NC-SA 4.0, but the team must retain dated evidence of the original Kaggle terms before final acceptance. Raw third-party data will remain outside Git. Preparation will remove duplicate and conflicting-text groups before splitting, review low-confidence examples, mask mentions and URLs, and exclude unused personal metadata. The three developers will audit 90 source examples in total, with 10 per sentiment for English, MSA, and Egyptian, and a second reviewer will check at least 20 percent of each sample.",
+)
+
 doc.add_heading("Pending Decisions", level=1)
 pending_intro = doc.add_paragraph(
     "The following choices are intentionally open. They should be agreed before implementation expands beyond data discovery and manual inspection."
@@ -743,6 +794,7 @@ add_table(
     [Inches(2.35), Inches(4.55)],
 )
 
+doc.add_page_break()
 doc.add_heading("How the Team Will Maintain This Log", level=1)
 for text in (
     "Add a decision only after the team agrees to it.",

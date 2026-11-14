@@ -6,12 +6,13 @@ SentiLingo is a five-week capstone project that will classify customer feedback 
 
 | | |
 |---|---|
-| **Current status** | Planning and design package complete; dataset selection is next |
+| **Current status** | Primary datasets approved; the manual acceptance audit and Dataset v1 are next |
 | **Planning date** | 2 November 2026 |
 | **Final presentation** | 4 December 2026 |
 | **Repository** | https://github.com/AhmedMoenes/SentiLingo |
 | **Documentation** | [Project documentation PDF](docs/SentiLingo_Project_Documentation_Parts_1-5.pdf) |
 | **Presentation package** | [Concept presentation, editable deck, and illustration video](presentation/README.md) |
+| **Dataset register** | [Selected sources, acceptance checks, and ownership](docs/dataset-source-register.md) |
 
 ## Problem statement
 
@@ -106,7 +107,7 @@ The build script uses Google Chrome or Microsoft Edge in headless mode and PyMuP
 ## Current limitations
 
 - No trained model, dataset build, or application is committed yet.
-- Dataset selection and licensing still require approval.
+- The English licence evidence, 90-example manual audit, prepared dataset, and frozen splits remain incomplete.
 - The exact submission deadline, and whether Azure or BiLSTM is mandatory, still require instructor confirmation.
 - Performance claims will not be made until reproducible evaluation results exist.
 
