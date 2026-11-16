@@ -278,7 +278,8 @@ add_table(
         ("DD 009", "Training compute strategy", "Approved", "24 October 2026"),
         ("DD 010", "Database persistence architecture", "Approved", "2 November 2026"),
         ("DD 011", "Multi-page dashboard UI and UX", "Approved", "3 November 2026"),
-        ("DD 012", "Hybrid dataset strategy", "Approved", "14 November 2026"),
+        ("DD 012", "Hybrid dataset strategy", "Superseded in part", "14 November 2026"),
+        ("DD 013", "Egyptian synthetic dataset draft", "Approved for review", "16 November 2026"),
     ],
     [Inches(0.8), Inches(3.2), Inches(1.3), Inches(1.6)],
 )
@@ -731,6 +732,11 @@ add_labeled_paragraph(
 doc.add_heading("DD 012 Hybrid Dataset Strategy", level=1)
 add_labeled_paragraph(
     doc,
+    "Status.",
+    "Superseded in part by DD 013 for the Egyptian Arabic source. The English and Modern Standard Arabic source decisions remain active.",
+)
+add_labeled_paragraph(
+    doc,
     "Decision.",
     "Use a hybrid dataset strategy. Twitter US Airline Sentiment is the primary English customer-support source. ArSarcasm-v2 records tagged as Modern Standard Arabic or Egyptian are the primary Arabic sources. The team will also create a separate, human-reviewed customer-feedback evaluation set and will report benchmark and customer-feedback results separately.",
 )
@@ -775,7 +781,57 @@ add_table(
 add_labeled_paragraph(
     doc,
     "Implementation consequence.",
-    "The converted Twitter US Airline dataset card declares CC BY-NC-SA 4.0, but the team must retain dated evidence of the original Kaggle terms before final acceptance. Raw third-party data will remain outside Git. Preparation will remove duplicate and conflicting-text groups before splitting, review low-confidence examples, mask mentions and URLs, and exclude unused personal metadata. The three developers will audit 90 source examples in total, with 10 per sentiment for English, MSA, and Egyptian, and a second reviewer will check at least 20 percent of each sample.",
+    "The converted Twitter US Airline dataset card declares CC BY-NC-SA 4.0, but dated evidence of the original Kaggle terms is still needed. Raw third-party data remains outside Git. Preparation removes duplicate and conflicting-text groups before splitting, reviews low-confidence examples, masks mentions and URLs, and excludes unused personal metadata. The earlier Egyptian public-data plan was superseded by DD 013.",
+)
+
+doc.add_heading("DD 013 Egyptian Synthetic Dataset Draft", level=1)
+add_labeled_paragraph(
+    doc,
+    "Decision.",
+    "Replace the Egyptian slice of ArSarcasm-v2 with a filled 450-record synthetic Egyptian Arabic customer-feedback draft. The records and draft labels are AI-produced. One project owner will review, rewrite or reject records and approve final labels before the dataset is frozen.",
+)
+add_labeled_paragraph(
+    doc,
+    "Reason.",
+    "The 90-record manual audit of the ArSarcasm-v2 Egyptian slice kept 46 records, marked 6 for discussion, and removed 38 because of dialect, label, relevance, or quality problems. The synthetic draft supplies complete customer-feedback examples for owner review within the remaining schedule. It cannot be described as human-authored or gold data before that review.",
+)
+doc.add_heading("Alternatives Not Selected", level=2)
+add_table(
+    doc,
+    ["Alternative", "Why it was not selected", "Consequence of skipping it"],
+    [
+        (
+            "Keep the ArSarcasm-v2 Egyptian slice",
+            "The manual audit found too many records requiring removal or discussion for it to serve as the trusted Egyptian source.",
+            "The project loses public-data volume but gains clearer provenance, language fit, and label quality.",
+        ),
+        (
+            "Find another public Egyptian dataset",
+            "Available candidates add licence uncertainty, domain mismatch, label remapping, or a new audit workload that threatens the five-week schedule.",
+            "External author and domain diversity is reduced and must be listed as a limitation.",
+        ),
+        (
+            "Hand-author all 450 texts",
+            "One project owner cannot write and review that volume within the remaining schedule.",
+            "The synthetic source and its repeated style must be disclosed; model scores do not establish real customer performance.",
+        ),
+        (
+            "Use real private customer messages",
+            "The team does not have documented organisational permission, consent, or a safe anonymisation process for real customer data.",
+            "The dataset cannot be presented as real production traffic, but privacy and authorisation risk stay out of scope.",
+        ),
+        (
+            "Use the synthetic set only for evaluation",
+            "The selected plan includes a controlled Egyptian training subset for adaptation and comparison.",
+            "The set is divided into Train, Validation, and Test roles, so fewer records remain for final testing.",
+        ),
+    ],
+    [Inches(1.65), Inches(2.65), Inches(2.6)],
+)
+add_labeled_paragraph(
+    doc,
+    "Implementation consequence.",
+    "The draft contains 450 filled records across ten customer-feedback scenarios, with 150 per sentiment. The proposed split is 315 Train, 63 Validation, and 72 Test records. Related phrasings of one situation stay in one split. The project owner reviews all text and labels, records corrections, and freezes an accepted version. The synthetic source and repeated patterns must be disclosed. Results cannot be claimed representative of real customer traffic without separate authorised evaluation.",
 )
 
 doc.add_heading("Pending Decisions", level=1)

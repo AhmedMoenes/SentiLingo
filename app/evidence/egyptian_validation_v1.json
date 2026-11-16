@@ -1,0 +1,19 @@
+{
+  "scope": "Egyptian Arabic synthetic data; validation only",
+  "dataset_version": "egyptian_v1",
+  "dataset_sha256": "921356850105dc37ef0b07cdcf18e9d20c8fa2e9f360cca29023aeeb2e425ce0",
+  "model": "Combined word and character TF-IDF + Logistic Regression",
+  "candidate_id": "combined_LogisticRegression",
+  "selection_metric": "Egyptian validation macro-F1",
+  "train_count": 315,
+  "validation_count": 63,
+  "test_count_reserved": 72,
+  "macro_f1": 0.7175,
+  "accuracy": 0.7143,
+  "dummy_macro_f1": 0.1667,
+  "class_f1": {"Negative": 0.6809, "Neutral": 0.8718, "Positive": 0.6},
+  "class_recall": {"Negative": 0.7619, "Neutral": 0.8095, "Positive": 0.5714},
+  "labels": ["Negative", "Neutral", "Positive"],
+  "confusion_matrix": [[16, 0, 5], [2, 17, 2], [8, 1, 12]],
+  "source_report": "outputs/egyptian-baselines-v1/validation_results.json"
+}

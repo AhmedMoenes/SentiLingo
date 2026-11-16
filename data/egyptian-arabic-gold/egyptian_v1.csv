@@ -1,0 +1,451 @@
+﻿item_id,text,label,language,source_type,scenario,split
+EG-0001,المنتج مطابق للصور والوصف على الموقع.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Test
+EG-0002,نسيت الباسورد بتاع الحساب، أعمل إيه عشان أغيره؟,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0003,الطلب جه غلط، والدعم رجعلي فلوسي في دقايق.,Positive,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0004,التحويل اتخصم من الحساب ولسه ما وصلش للطرف التاني.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0005,هل البيانات بتتحفظ تلقائي لو قفلت الصفحة؟,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0006,الإيميل وصلني على طول بكل بيانات الحجز من غير غلطة.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0007,أقدر أنزل تسجيلات المحاضرات على جهازي؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0008,الغرفة كانت نضيفة ومرتبة وقت ما وصلت.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0009,الحاجة تستاهل فلوسها، والسعر ما زادش وقت الدفع.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Validation
+EG-0010,طالب لارج ووصلني سمول، واضح إن حد غلط في التجهيز.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0011,معادي كان الساعة ستة ودخلت تمانية ونص، يعني الحجز مالوش لازمة.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Validation
+EG-0012,إزاي أقدم طلب مراجعة لدرجة التكليف؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0013,الحجز اتلغى من غير ما حد يبلغني.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0014,طلبنا وفضلنا مستنيين قرب ساعة، ولا كلمة اعتذار من حد.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0015,فين أكتب للمطعم إني عايز الأكل من غير بصل؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0016,فضلت مستني على اللينك وفي الآخر عرفت إن المحاضرة اتلغت، ومحدش بلغنا قبلها.,Negative,Egyptian Arabic,AI_draft,Education or training,Validation
+EG-0017,تغطية الواي فاي بقت ممتازة في كل البيت.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0018,الملح في الأكل كان فظيع لدرجة إني ما قدرتش أكمله.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0019,ممكن الكود يوصلني على الإيميل بدل رسالة الموبايل؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0020,سددت الفاتورة في دقيقة ووصلني الإيصال على طول.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0021,الرحلة اتلغت والفلوس رجعت المحفظة على طول، من غير ما أكلم حد.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0022,العربية كانت نضيفة ومريحة جداً.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0023,الرحلة اتلغت، الفلوس هترجع المحفظة امتى؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0024,الكود جه في ثانية والعملية خلصت من غير أي مشكلة.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0025,ممكن أعدل بيانات الحجز قبل المعاد؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0026,ممكن أعرف الخدمات المفعلة على الخط؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0027,إيه طريقة الاعتراض على قراءة العداد؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0028,فيه خانة للملاحظات قبل ما أبعت الطلب؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0029,الطلب وصل كامل وكل الإضافات كانت موجودة.,Positive,Egyptian Arabic,AI_draft,Food delivery,Test
+EG-0030,المدرب شرحه بسيط ومفهوم، والمواعيد عمرها ما اتلخبطت.,Positive,Egyptian Arabic,AI_draft,Education or training,Validation
+EG-0031,طلب الاستبدال واقف من أيام ومحدش رد عليا.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0032,من ساعة التحديث بدخل الحساب في ثانية، حلو جداً.,Positive,Egyptian Arabic,AI_draft,App or software,Train
+EG-0033,البلاغ متسجل من يوم الحد، ولا فني اتصل ولا حد ظهر.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0034,حجزت معاد ولما وصلت قالوا الدكتور مش موجود.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0035,متوسط وقت توصيل الطلبات في المنطقة قد إيه؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Validation
+EG-0036,السعر النهائي طلع أعلى بكتير من التقدير.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Validation
+EG-0037,إيه خطوات استبدال المنتج بعد الاستلام؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Test
+EG-0038,الكورس شارح نسخ قديمة، والأدوات اللي كانت في الإعلان مش موجودة أصلاً.,Negative,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0039,لو المنتج ما ناسبنيش، أبدله إزاي؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Test
+EG-0040,الفلوس نزلت من رصيدي من يومين والشخص التاني لسه ما استلمش حاجة.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0041,فين ألاقي كام جيجا استخدمت وفاضل كام؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Test
+EG-0042,مفيش مكالمة بتكمل معايا للآخر، الخط بيفصل في النص.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0043,الشهادة نزلت بعد الكورس بيومين، واسمي مكتوب صح.,Positive,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0044,السعر النهائي بيشمل التوصيل ولا بيتحسب لوحده؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0045,من ساعة التحديث وأنا تايه في التطبيق، الحاجات اللي كنت بستخدمها كل يوم مش عارف ألاقيها.,Negative,Egyptian Arabic,AI_draft,App or software,Train
+EG-0046,فين ألاقي المقاسات بالسنتي عشان أختار صح؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0047,الحفظ التلقائي اشتغل كويس وما ضاعش مني أي تعديل.,Positive,Egyptian Arabic,AI_draft,App or software,Test
+EG-0048,فيه اختيار أقفل بيه إشعارات العروض وأسيب إشعارات الطلبات بس؟,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0049,اتصلت أربع مرات وكل مرة يقولولي هنرفع شكوى، والمشكلة زي ما هي.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0050,بعد الراوتر الجديد النت بقى قوي حتى في المطبخ.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0051,الطلب اتساب عند عمارة تانية، والمندوب حتى ما اتصلش.,Negative,Egyptian Arabic,AI_draft,Food delivery,Validation
+EG-0052,بعد ما غيروا الراوتر، النت بقى بيوصل للصالة بس وباقي الشقة مفيش.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0053,عايز أغير الرقم اللي بيجيله كود التأكيد، أعمل كده إزاي؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0054,مبلغ الرحلة الملغية رجع فوراً من غير ما أقدم شكوى.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0055,الأكل كان حلو جداً وباين إنه معمول طازة.,Positive,Egyptian Arabic,AI_draft,Food delivery,Test
+EG-0056,أقدر أتابع مكان المندوب أثناء التوصيل؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0057,أقدر أدفع فاتورة الكهرباء من التطبيق؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Test
+EG-0058,سعر الكشف شامل المتابعة ولا ليها رسوم تانية؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0059,اتحاسبت على خدمة ما طلبتهاش أصلاً.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0060,فضلت مستني ربع ساعة والعربية على الخريطة، وفجأة الرحلة اتلغت.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0061,النت على الخط سريع حتى بالليل لما الكل بيكون فاتح.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0062,أقدر أشوف تفاصيل استهلاك الكهرباء للشهر ده؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0063,ينفع أختار عربية بتكييف قبل الحجز؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0064,من الشهر ده الإرسال بقى قوي ومفيش مكالمة بتقطع.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0065,المحاضرات منتظمة والمدرب بيشرح بطريقة واضحة.,Positive,Egyptian Arabic,AI_draft,Education or training,Validation
+EG-0066,المنتج وصل سليم وجودته أحسن من المتوقع.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0067,اسمي اتكتب غلط في الملف وكان لازم أعمل كل الورق من الأول.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0068,المكان هادي ومريح جداً للإقامة.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Validation
+EG-0069,قدمت بلاغ عن العطل من يومين ولسه محدش جه.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0070,الواجهة الجديدة منظمة وسهل أوصل لأي حاجة.,Positive,Egyptian Arabic,AI_draft,App or software,Train
+EG-0071,دفعت نفس السعر اللي ظهر قبل الطلب، ومفيش أي زيادة.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0072,مواعيد خدمة العملاء بتكون لحد الساعة كام؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0073,خدمة العملاء شغالة أربعة وعشرين ساعة؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0074,الشكل الجديد مريح جداً، كل حاجة في مكانها.,Positive,Egyptian Arabic,AI_draft,App or software,Train
+EG-0075,الطلب ناقص وجبة كاملة رغم إني دفعت تمنها.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0076,فيه طريقة أرجّع بيها كلمة السر من غير ما أعمل حساب جديد؟,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0077,الموظف كان فاهم شغله وحل مشكلتي في خمس دقايق.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0078,عادةً بندخل للدكتور في المعاد ولا بنستنى شوية؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Test
+EG-0079,النتيجة نزلت على التطبيق تاني يوم، وجالي تنبيه أول ما طلعت.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Validation
+EG-0080,المقاس طلع مظبوط بالضبط زي الوصف.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Validation
+EG-0081,الكود مش بييجي في رسالة خالص، ومش قادر أدفع أي حاجة من الصبح.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0082,المحتوى عملي ومحدث وقدرت أطبق اللي اتعلمته.,Positive,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0083,عرفت سعر الكشف قبل الحجز، ودفعت نفس المبلغ في العيادة.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Test
+EG-0084,عملت تحويل والمبلغ اتسحب، بس الطرف التاني بيقول مفيش حاجة وصلت.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0085,ممكن أعرف جدول المقاسات قبل ما أطلب؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0086,فين أعرف استهلاكي بالكيلووات الشهر ده؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0087,الصوت كان عالي طول الليل وما عرفتش أنام خالص.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0088,هل المنهج فيه تطبيق عملي على الأدوات الجديدة؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0089,بدلت المقاس في يومين والمندوب جه خد القديم من البيت.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0090,الرقم اللي في الفاتورة أكبر من اللي على العداد فعلاً، ودفعت فرق مش من حقهم.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0091,فيه مواعيد فاضية مع الدكتور الخميس الجاي؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0092,التطبيق بقى بيفتح على طول بعد التحديث، فرق كبير.,Positive,Egyptian Arabic,AI_draft,App or software,Train
+EG-0093,رمز التحقق وصل بسرعة والدفع تم من أول محاولة.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0094,سعر معقول جداً بالنسبة للخامة، ومفيش مصاريف مستخبية.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Validation
+EG-0095,الإشعارات بتوصل في وقتها وبتساعدني أتابع الطلب.,Positive,Egyptian Arabic,AI_draft,App or software,Validation
+EG-0096,قبل ما أأكد كانت الرسوم حاجة، وبعد الدفع لقيت اتخصم أكتر.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0097,العربية ما كانتش نضيفة والتكييف مش شغال.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0098,طالب تلات وجبات ووصلوا اتنين بس، والفلوس اتدفعت كاملة.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0099,قعدت في الانتظار وقت طويل جداً مع إني حاجز من بدري.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Validation
+EG-0100,وصلت الفندق لقيت حجزي ملغي، ولا رسالة ولا مكالمة قبلها.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0101,الاستقبال اتعامل بلطف جداً واتأكد من كل بياناتي.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0102,الأوردر بيوصل عندنا في حوالي كام دقيقة؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Validation
+EG-0103,المبلغ اللي اتسحب من الحساب مش هو اللي كان مكتوب في الشاشة، فيه فرق مش مفهوم.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0104,الكرتونة وصلت مفتوحة والجهاز اللي جواها مكسور.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Test
+EG-0105,كلمت خدمة العملاء كذا مرة ومحدش حل مشكلة الخط.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0106,الإرسال عندي بيروح ويرجع طول اليوم، وده بقاله أسبوع.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0107,كل اللي طلبته وصل، حتى الصوصات الزيادة ما نسيوهاش.,Positive,Egyptian Arabic,AI_draft,Food delivery,Test
+EG-0108,أقدر أطلب فني يغير مكان الراوتر في الشقة؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0109,سرعة الإنترنت على الموبايل ممتازة حتى وقت الزحمة.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0110,النت فصل وأنا شغال، ولما رجعت لقيت كل حاجة محفوظة.,Positive,Egyptian Arabic,AI_draft,App or software,Test
+EG-0111,الواجهة الجديدة معقدة ومش لاقي الحاجات الأساسية.,Negative,Egyptian Arabic,AI_draft,App or software,Train
+EG-0112,الأكل مالح زيادة ومش شبه الوصف خالص.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0113,الحساب كان واضح ومفيش أي رسوم غير متوقعة.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0114,النت على الخط بقى زحف، حتى الواتساب بياخد وقت عشان يبعت.,Negative,Egyptian Arabic,AI_draft,Telecom service,Test
+EG-0115,اجتماعاتي الأونلاين بقت تعدي من غير ولا قطع.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0116,حولت لأخويا والفلوس وصلته في لحظتها، والتفاصيل كانت واضحة.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0117,الكابتن وصل في دقيقتين ووقف في نفس المكان اللي حددته.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0118,معاد الدخول للأوضة الساعة كام؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0119,لقيت الأكل عند بواب العمارة اللي جنبنا، ومحدش كلمني خالص.,Negative,Egyptian Arabic,AI_draft,Food delivery,Validation
+EG-0120,دفعت نفس المبلغ اللي اتقالي وقت الحجز بالظبط.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0121,فتحت الكيس لقيت وجبة ناقصة، ودي محسوبة في الفاتورة.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0122,النت مستقر جداً الشهر ده، شغلي من البيت ماشي تمام.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0123,الفيديو بيعلق كل دقيقتين، والنت عندي سليم.,Negative,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0124,يومين من غير خدمة ومستنيين الفني اللي قالوا جاي.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0125,ميزة الحفظ الأوتوماتيك أنقذتني النهارده.,Positive,Egyptian Arabic,AI_draft,App or software,Test
+EG-0126,السواق كنسل الرحلة، وبرضه التطبيق سحب الفلوس من الكارت.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Test
+EG-0127,راجعت الفاتورة على العداد ولقيتها مظبوطة.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0128,بعد التحديث، سجل العمليات القديمة بقى في أنهي قايمة؟,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0129,مفيش أوضة في الشقة النت ضعيف فيها دلوقتي.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0130,التطبيق حدد مكان الركوب بعيد عن العنوان اللي كتبته.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0131,ينفع أشوف الاستهلاك يوم بيوم من التطبيق؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Test
+EG-0132,الراوتر الجديد مش بيغطي غير أوضة واحدة.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0133,أول ما دخلت الأوضة لقيت الملايات مش متغيرة والحمام مش نضيف.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0134,من الساعة تسعة بالليل النت بيفصل، وشغلي كله أونلاين.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0135,ولا مرة الفيديو علق، والصوت نقي جداً.,Positive,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0136,الأكل وصل بارد وبعد الوقت المحدد بساعة.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0137,التطبيق بيقفل كل مرة أحاول أدفع الفاتورة.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0138,كل موظف بيوعدني بحل، وفي الآخر الخط لسه بايظ.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0139,دليل المقاسات كان دقيق، والقطعة جت على مقاسي.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Validation
+EG-0140,أي حاجة طلبناها كانت بتيجي بسرعة، والطاقم كله ذوق.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0141,عدى أسبوع على طلب الاسترداد والحالة زي ما هي، ولا حد بيرد.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0142,إزاي أشوف الخدمات المشترك فيها على رقمي؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0143,السعر المكتوب على الموقع أقل من اللي اتطلب مني في العيادة.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0144,العربية ريحتها حلوة والكراسي مريحة، مشوار لطيف.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0145,أقدر أحجز رحلة لوقت معين بكرة؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0146,الشكوى اتقفلت فجأة ولا فلوس رجعت ولا حد اتواصل معايا.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0147,تجديد الباقة تم بسهولة ومن غير أي مشاكل.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0148,قدمت بلاغ عطل، أعرف وصل لفين منين؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0149,فين ألاقي تفاصيل رسوم التحويل قبل التأكيد؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0150,الموظفين محترمين جداً وبيلبوا الطلبات من غير تأخير.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0151,فيه ألوان تانية من نفس الموديل ولا ده اللون الوحيد؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0152,التكليف اتصحح غلط ومحدش رد على اعتراضي.,Negative,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0153,الكراسي كانت وسخة والجو جوه العربية خنقة من غير تكييف.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0154,الأوضة كانت جاهزة ونضيفة جداً أول ما دخلت.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0155,الشبكة عندنا فيها أعمال صيانة الأيام دي؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Validation
+EG-0156,لو طلبي وصل ناقص صنف، أكلم مين؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0157,لو عايز أعترض على القراءة، أروح فين وأقدم إيه؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0158,الخدمة اتأخرت ومحدش اعتذر أو وضح السبب.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0159,لو أجلت الحجز يومين، هدفع غرامة؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0160,أول ما أوصل لخطوة الدفع التطبيق يخرجني برا، جربت أكتر من مرة.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0161,رحت في معادي بالظبط واتفاجئت إن الدكتور مش جاي النهارده.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0162,رسوم الكشف اللي دفعتها غير السعر المعلن.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0163,تغيير معاد الإقامة بيتحسب عليه مصاريف؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0164,هل في تحديث جديد للتطبيق نزل النهارده؟,Neutral,Egyptian Arabic,AI_draft,App or software,Validation
+EG-0165,لو الباقة خلصت قبل الشهر، أقدر أزود جيجات؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0166,فيه دليل مقاسات للمنتج ده؟ مش عايز أطلب مقاس غلط.,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0167,الاسترداد بعد إلغاء الرحلة بيتم على طول ولا بياخد يوم؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0168,تسجيل الدخول بقى سهل وسريع بعد التحديث.,Positive,Egyptian Arabic,AI_draft,App or software,Train
+EG-0169,كان السعر في السلة حاجة، وأول ما رحت للدفع طلع أغلى ومحدش فسر ليه.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0170,فيه نسخة جديدة من التطبيق ولا لسه؟,Neutral,Egyptian Arabic,AI_draft,App or software,Validation
+EG-0171,لو لغيت العملية، الفلوس بترجع الحساب امتى تقريباً؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0172,الفني جه في الوقت اللي اتفقنا عليه وخلص في نص ساعة.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0173,لقيت في الفاتورة بند لحاجة أنا عمري ما طلبتها.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0174,عايز أراجع العمليات اللي عملتها الشهر اللي فات، ألاقيها فين دلوقتي؟,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0175,المحاضرة اتلغت في آخر لحظة من غير أي تنبيه.,Negative,Egyptian Arabic,AI_draft,Education or training,Validation
+EG-0176,مصاريف الشحن داخلة في السعر المكتوب؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0177,فيه شغل على الأبراج في المنطقة النهارده ولا لأ؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Validation
+EG-0178,موظفة الاستقبال كانت متعاونة وراجعت البيانات معايا.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0179,الكورس فيه مشاريع عملية ولا كله شرح نظري؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0180,اللي وصلني هو نفس اللي في الصور بالظبط.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Test
+EG-0181,ممكن تنزلوا صور للمنتج من الجنب ومن ورا؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0182,المواصفات كلها مظبوطة زي المكتوب، مفيش أي اختلاف.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Test
+EG-0183,الجيجات خلصت في أسبوع وأنا بالعافية فاتح النت.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0184,آخر معاد أقدر أكلمكم فيه بالليل إمتى؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0185,هل السعر المعلن شامل كل الرسوم؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0186,عرفت المصاريف قبل ما أأكد، ودفعت نفس المبلغ بالظبط.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0187,الفاتورة واضحة والاستهلاك مطابق للقراءة.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0188,إزاي أعرف استهلاك الباقة بالتفصيل؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Test
+EG-0189,الدعم عوضني بسرعة لما حصل خطأ في الطلب.,Positive,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0190,الفاتورة كانت مفصلة ومفهومة، مفيش أي بند غريب.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0191,الرحلة سعرها معقول ومفيش أي لعب في الحساب.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0192,العيادة منظمة جداً، ما استنيتش غير خمس دقايق.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0193,جالي اتصال يأكد المعاد يوم قبلها، ودخلت في الميعاد بالظبط.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0194,لو عايز أراجع درجة التكليف، أبعت الطلب لمين؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0195,السعر ده نهائي ولا فيه ضرايب وخدمة هتتضاف؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0196,الشهادة وصلت بسرعة وبياناتها كلها صحيحة.,Positive,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0197,سداد الكهرباء متاح في التطبيق ولا لازم أروح الفرع؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Test
+EG-0198,فيه نوع رحلة مضمون فيه التكييف؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0199,الفلوس ما رجعتش لحد دلوقتي، وكل ما أسأل يقولولي استنى.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0200,هل ينفع أغير طريقة استلام رمز التحقق؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0201,التطبيق فيه خدمة دفع فواتير المرافق زي الكهرباء؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Test
+EG-0202,التحديث الجديد خلّى التطبيق أسرع بكتير.,Positive,Egyptian Arabic,AI_draft,App or software,Train
+EG-0203,تحديد المكان في التطبيق كان دقيق وسهل.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0204,هل في صور إضافية للمنتج من زوايا مختلفة؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0205,ينفع حد ييجي ينقل الراوتر لمكان تاني عشان الإشارة تبقى أحسن؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0206,طلبت إلغاء الخدمة واتلغت في ساعتها، وفلوسي رجعت.,Positive,Egyptian Arabic,AI_draft,Telecom service,Validation
+EG-0207,من أنضف العربيات اللي ركبتها، والتكييف كان شغال كويس.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0208,خلصت الكورس والامتحان من شهر والشهادة لسه ما طلعتش.,Negative,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0209,فيه خاصية أطلب عربية مسبقاً للساعة سبعة الصبح؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0210,هل في عطل عام في الإنترنت في منطقتنا؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0211,هل المنتج متاح بلون تاني؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0212,نمت كويس جداً، المكان هادي بجد.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Validation
+EG-0213,هو في صيانة للشبكة في منطقتنا النهارده؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Validation
+EG-0214,ممكن أضيف ملاحظة للمطعم قبل تأكيد الطلب؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0215,مش فاهم الباقة راحت فين، استخدامي قليل جداً والرصيد خلص.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0216,النت بيقطع كل ليلة ومش عارف أشتغل من البيت.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0217,الدكتور بيكشف الخميس ولا أدور على يوم تاني؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0218,تأكيد الحجز وصل بسرعة وكل التفاصيل كانت صحيحة.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0219,ما احتجتش أروح المعمل تاني، النتيجة وصلتني أونلاين بسرعة.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Validation
+EG-0220,جددت الباقة من التطبيق في ثواني.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0221,الخريطة جابت مكاني بالظبط من غير ما أكتب العنوان.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0222,أحسب حسابي أستنى قد إيه في العيادة بعد معادي؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Test
+EG-0223,كنت جاي أرتاح، بس الدوشة اللي حوالين الأوضة ما خلتنيش أهدى لحظة.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0224,المقاس اللي وصل غير اللي اخترته في الطلب.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0225,طبقت اللي اتعلمته في شغلي على طول، الكورس عملي بجد.,Positive,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0226,الباقة شغالة بس السرعة ضعيفة جداً، ولا فيديو ولا صفحة بتحمل.,Negative,Egyptian Arabic,AI_draft,Telecom service,Test
+EG-0227,الغرفة ما كانتش نضيفة وقت الاستلام.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0228,لو كتبت رقم التليفون غلط في الحجز، أقدر أصلحه؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0229,طعم الوجبة جميل والمكونات طازة.,Positive,Egyptian Arabic,AI_draft,Food delivery,Test
+EG-0230,المكان كان دوشة ومقدرتش أرتاح.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0231,الالتزام بالمواعيد عندهم يفرق، كل حاجة مشيت زي ما اتقال.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0232,من أحلى الوجبات اللي طلبتها، كل حاجة فيها فريش.,Positive,Egyptian Arabic,AI_draft,Food delivery,Test
+EG-0233,عجبني إن الرسوم مكتوبة بوضوح ومفيش أي خصم زيادة.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0234,الشبكة بقت ثابتة والمكالمات واضحة جداً.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0235,المنتج وصل مكسور والتغليف كان مفتوح.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Test
+EG-0236,دوست حفظ كذا مرة ومفيش حاجة اتسجلت، وكل الشغل اللي عملته راح.,Negative,Egyptian Arabic,AI_draft,App or software,Test
+EG-0237,أول مرة الدفع يعدي معايا من غير ما أعيد، الرسالة وصلت فوراً.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0238,الدخول بالبصمة وفر عليا وقت كتير، تسلم إيديكم.,Positive,Egyptian Arabic,AI_draft,App or software,Train
+EG-0239,ممكن آخد أوضة من الناحية الداخلية؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0240,فيه طريقة أغير بيها بيانات المريض في الحجز قبل الزيارة؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0241,رسوم العملية كانت واضحة من البداية ومفيش أي مفاجآت.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0242,السواق وصل بسرعة والتزم بمكان الركوب.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0243,قدمت على استبدال المنتج ومن ساعتها مفيش أي خطوة حصلت.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0244,الجدول بتاع الترم الجاي هيتعلن امتى؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0245,الاستبدال اتعمل بسهولة ومن غير لف ودوران.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0246,مش عارف أسدد الفاتورة لأن التطبيق بيقع في نص العملية.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0247,الدفع من الموبايل وفر عليا مشوار، والإيصال نزل في نفس اللحظة.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0248,أقدر أغير تاريخ الحجز من غير رسوم؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0249,أول مرة أدخل للدكتور في الوقت اللي حاجزه.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0250,لو نقلت الراوتر للصالة بنفسي، هيأثر على الخدمة؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0251,المندوب ساب الطلب في مكان غلط ومكلمنيش.,Negative,Egyptian Arabic,AI_draft,Food delivery,Validation
+EG-0252,الأكل وصل سخن وفي المعاد بالضبط.,Positive,Egyptian Arabic,AI_draft,Food delivery,Test
+EG-0253,تكلفة الكشف كانت واضحة من أول خطوة.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Test
+EG-0254,لو غيرت مكاني بعد الطلب، أغير العنوان إزاي؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0255,الشكل الجديد ده لخبطني جداً، أي حاجة بسيطة بقت محتاجة دوران.,Negative,Egyptian Arabic,AI_draft,App or software,Train
+EG-0256,امتى بيرجع مبلغ الرحلة الملغية للمحفظة؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0257,كل ما أحاول أدخل يقولي البيانات غلط، مع إني متأكد من الباسورد.,Negative,Egyptian Arabic,AI_draft,App or software,Test
+EG-0258,التسجيلات بتتشاف أونلاين بس ولا ينفع تتحمل؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0259,بستفيد جداً من الكورس، كل محاضرة في معادها والشرح سهل.,Positive,Egyptian Arabic,AI_draft,Education or training,Validation
+EG-0260,إلغاء الخدمة الإضافية تم فوراً والرصيد رجع.,Positive,Egyptian Arabic,AI_draft,Telecom service,Validation
+EG-0261,الشهادة بتصدر بعد انتهاء التدريب بكام يوم؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Validation
+EG-0262,فيه خطوات معينة لمراجعة قراءة العداد؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0263,الملاحظات على التكليف كانت مفيدة، والمدرب وضح كل نقطة.,Positive,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0264,استنيت ساعة زيادة عن المعاد، وفي الآخر الأكل جه ساقع.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0265,بعد ما أخلص الكورس، الشهادة بتوصل امتى؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Validation
+EG-0266,ركبت عربية ريحتها وحشة، وكمان السواق قال التكييف بايظ.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0267,أول ما أدوس على الطلبات الشاشة بتقف والتطبيق يقفل لوحده.,Negative,Egyptian Arabic,AI_draft,App or software,Test
+EG-0268,الجهاز الجديد إشارته ضعيفة جداً، أول ما أخرج من الأوضة النت يقطع.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0269,التغليف كان محترم والمنتج نفسه فاجئني بجودته.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0270,الدرجة اللي خدتها في التكليف مش منطقية، وبعت اعتراض ومفيش رد.,Negative,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0271,الإنترنت على الموبايل بطيء لدرجة إن الصفحات مش بتفتح.,Negative,Egyptian Arabic,AI_draft,Telecom service,Test
+EG-0272,التصميم الجديد خلى التطبيق أسهل بكتير حتى لأمي.,Positive,Egyptian Arabic,AI_draft,App or software,Train
+EG-0273,الأوردر مظبوط بالحرف، تسلموا.,Positive,Egyptian Arabic,AI_draft,Food delivery,Test
+EG-0274,اشتكيت من القراءة واتصلحت في يومين والفاتورة نزلت.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0275,التسجيلات واضحة وبتتحمل بسرعة حتى على نت ضعيف.,Positive,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0276,الاستقبال سجل بياناتي غلط واضطريت أعيد الإجراءات.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0277,التوصيل اتأخر جامد والأكل وصل ما ينفعش يتاكل من برودته.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0278,كنت قلقان من الطلب أونلاين، بس الحاجة طلعت ممتازة.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0279,التحويل وصل في ثواني والتطبيق وضح كل التفاصيل.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0280,الأوردر جه في الوقت اللي التطبيق قاله والأكل لسه بيطلع بخار.,Positive,Egyptian Arabic,AI_draft,Food delivery,Test
+EG-0281,فيه فورم معين لطلب إعادة تصحيح التكليف؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0282,الباقة خلصت بسرعة رغم إني تقريباً ما استخدمتهاش.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0283,رمز التحقق مش بيوصل وده موقف كل عمليات الدفع.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0284,المادة جديدة ومرتبطة بالسوق، مش مجرد كلام نظري.,Positive,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0285,بقالي ساعة مستني رسالة التأكيد ومفيش، وكل مدفوعاتي واقفة.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0286,لو خرجت من الصفحة فجأة، اللي كتبته بيفضل محفوظ ولا بيضيع؟,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0287,توصيل سريع والأكل وصل سخن كأني في المطعم.,Positive,Egyptian Arabic,AI_draft,Food delivery,Test
+EG-0288,مواعيد المحاضرات الجديدة هتنزل إمتى؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0289,لبست الجاكيت لقيته مظبوط عليا، أول مرة ما أرجعش حاجة.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Validation
+EG-0290,موظف خدمة العملاء فهم المشكلة وحلها من أول مكالمة.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0291,التوصيل لمنطقتنا بياخد وقت قد إيه عادةً؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Validation
+EG-0292,اتعاملوا مع المشكلة باحترام وعوضوني بكوبون من غير ما أطلب.,Positive,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0293,النظافة عندهم ممتازة، كل حاجة في الغرفة مترتبة.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0294,كل خطوة في الطلب بيجيلي عليها تنبيه في وقتها، ده مريح.,Positive,Egyptian Arabic,AI_draft,App or software,Validation
+EG-0295,دخلت في معادي تقريباً والتنظيم كان ممتاز.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0296,كانت أسهل تجربة استبدال، كل حاجة خلصت من التطبيق.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0297,الريسبشن بيفتح من الساعة كام لحد كام؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0298,فيه كود أطلبه يعرض الخدمات اللي شغالة على الخط؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0299,عملية التحويل سريعة جداً، وكل بيانات العملية ظاهرة قدامي.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0300,الشهادة اتأخرت رغم إني خلصت كل المتطلبات.,Negative,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0301,الدعم قفل الشكوى من غير ما يرجعلي حقي.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0302,لقيت رصيدي نقص فجأة، وأنا ما فعلتش أي حاجة جديدة.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0303,استنيت في العيادة أكتر من ساعتين رغم الحجز.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Validation
+EG-0304,إمتى نتيجة التحليل هتظهر على الحساب؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Validation
+EG-0305,من امبارح الحساب مش بيفتح معايا، وكلمة السر هي هي ما غيرتهاش.,Negative,Egyptian Arabic,AI_draft,App or software,Test
+EG-0306,استلمت الطلب والغلاف مقطوع، ولما فتحته لقيت المنتج متكسر.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Test
+EG-0307,الرسوم اللي اتخصمت أعلى من المبلغ اللي كان ظاهر قبل الدفع.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0308,الاسترداد كان أوتوماتيك وسريع، ودي حاجة تتحترم.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0309,الخدمة كانت سريعة والموظفين متعاونين.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0310,الفاتورة الشهر ده جت ضعف اللي فات، واستهلاكنا ما اتغيرش.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0311,لغيت العملية والفلوس رجعت في نفس اليوم، ممتاز.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0312,شكراً على سرعة الرد، الفاتورة اتعدلت بعد مراجعة العداد.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0313,هل الغرفة بتكون جاهزة من الساعة كام؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0314,قالولي النتيجة هتطلع الخميس، والنهارده السبت ولسه مفيش حاجة.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0315,طلبت استرجاع المبلغ من أسبوع ومفيش أي تحديث.,Negative,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0316,أقدر أحدد إني عايز عربية مكيفة وأنا بطلب؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0317,التطبيق بيعرض الاستهلاك بالتفصيل ولا الفاتورة بس؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0318,الحساب فيه خدمة زيادة محدش سألني عليها، ودفعتها غصب عني.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0319,فيه خصم بيتكرر على الخط لخدمة أنا مش مشترك فيها.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0320,كل المطلوب مني اتعمل، ومع ذلك لحد النهارده مفيش شهادة.,Negative,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0321,اللي وصلني مالوش علاقة بالصور، اللون والخامة مختلفين تماماً.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Validation
+EG-0322,المدرب راجع التكليف وشرحلي الملاحظات بالتفصيل.,Positive,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0323,فيه خريطة أشوف عليها الطيار وهو جاي؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0324,الصور على الموقع مختلفة جداً عن المنتج الحقيقي.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Validation
+EG-0325,هعرف هدفع كام قبل ما أطلب العربية؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0326,التطبيق قال الرحلة بخمسين، ودفعت في الآخر قرب الضعف.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Validation
+EG-0327,دفعت الفاتورة من التطبيق بسهولة والإيصال ظهر فوراً.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0328,ينفع تعملوا الساندوتش ده من غير شطة؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0329,اتفاجئت إن الحجز مش موجود في السيستم، ومحدش عرفني إنه اتلغى.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0330,اتخصم مني تمن الرحلة، مع إن السواق هو اللي لغاها.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Test
+EG-0331,أخيراً حد في خدمة العملاء حل الموضوع من غير ما يحولني لحد تاني.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0332,عايز أعرف طريقة الاستبدال، أقدم الطلب منين وأبعت المنتج إزاي؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Test
+EG-0333,استرجاع المبلغ بعد إلغاء العملية بياخد كام يوم؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0334,الاستشارة بعد الكشف بتتحسب لوحدها؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0335,الطيار كلمني قبلها بدقايق وطلع لحد الشقة، ذوق جداً.,Positive,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0336,إزاي المنتج يغلى في صفحة الدفع؟ مفيش أي سبب مكتوب.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0337,المحتوى قديم ومش بيغطي الأدوات اللي اتوعدنا بيها.,Negative,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0338,امتى هنعرف مواعيد المحاضرات الجاية؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0339,لو بتدور على مكان تريح فيه أعصابك، ده المكان.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Validation
+EG-0340,لغيت الخدمة الزيادة من الكود ورصيدي رجع في دقيقة.,Positive,Egyptian Arabic,AI_draft,Telecom service,Validation
+EG-0341,التحويلات بتاخد قد إيه عشان تظهر في الحساب التاني؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0342,فيه مشكلة عامة في الخدمة عندنا النهارده؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0343,فين أقدر ألاقي سجل العمليات في النسخة الجديدة؟,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0344,إيه المدة المعتادة عشان المبلغ يرجع بعد الإلغاء؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0345,ينفع أجدول مشوار من النهارده لبكرة؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0346,مش عارف أسجل الدخول رغم إن كلمة السر صح.,Negative,Egyptian Arabic,AI_draft,App or software,Test
+EG-0347,الإشعارات بتتظبط منين؟ عايز أختار اللي يوصلني.,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0348,إزاي أعدل نقطة الركوب قبل ما السواق يوصل؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0349,العداد اتقري غلط واتحسب عليا مبلغ زيادة.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0350,الحقيقة المنتج طلع أوحش بكتير من اللي في الإعلان.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Validation
+EG-0351,فين الاختيار اللي أقول منه إن فيه حاجة ما وصلتش؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0352,النتيجة بتنزل على التطبيق بعد كام ساعة من السحب؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Validation
+EG-0353,نتيجة التحليل ظهرت بسرعة ووصلني إشعار بيها.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Validation
+EG-0354,إزاي أبلغ عن حاجة ناقصة في الطلب؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0355,نتيجة التحليل ما ظهرتش في الموعد اللي اتقاللي.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0356,الموظفة كانت صبورة وساعدتني أخلص الإجراءات بسرعة.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0357,كلمت الدعم عشان الطلب الغلط، وقفلوا التذكرة كأن المشكلة اتحلت.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0358,مش طبيعي الكهرباء تيجي بالمبلغ ده، ما شغلناش أي جهاز زيادة.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0359,بعت كذا رسالة بخصوص الاستبدال وكلها من غير رد.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0360,عندكم صور تانية توضح تفاصيل المنتج؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0361,السعر النهائي كان واضح ومناسب لجودة المنتج.,Positive,Egyptian Arabic,AI_draft,E-commerce or product review,Validation
+EG-0362,اتخصم رصيد من الخط من غير ما أشترك في أي خدمة.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0363,استلمت الغرفة وفيها تراب وزبالة من الضيف اللي قبلي.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0364,التطبيق بيوضح المندوب وصل لفين؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0365,إزاي أدفع تمن رحلة ما اتعملتش؟ السواق هو اللي لغى مش أنا.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Test
+EG-0366,سمعت إن فيه تحديث نازل، هو متاح دلوقتي على المتجر؟,Neutral,Egyptian Arabic,AI_draft,App or software,Validation
+EG-0367,الرسوم بتظهر قبل ما أأكد التحويل ولا بعدين؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0368,هل في غرف هادية بعيد عن الشارع؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0369,الاسترداد كان أسرع مما توقعت.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0370,لو وصلت بدري الصبح، ممكن أستلم الغرفة؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0371,الفرق بين السعر المتوقع واللي اتحاسبت عليه كبير ومش مفهوم.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Validation
+EG-0372,بعد انتظار طويل السواق كنسل، واضطريت أطلب من الأول وأتأخر.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0373,عايز أعرف هيتخصم كام مصاريف على التحويل قبل ما أبعته، ده بيبان فين؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0374,فيه غرف مش مطلة على الشارع الرئيسي؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0375,هنشتغل بإيدينا على الأدوات الجديدة جوه المنهج؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0376,التطبيق بيعمل حفظ أوتوماتيك ولا لازم أدوس حفظ بنفسي؟,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0377,بتفرج على فيديوهات من غير تقطيع حتى في المواصلات.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0378,ما استنيتش خالص، والسواق جه لحد باب البيت.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0379,التأخير كان كبير، والأسوأ إن الموظفين اتعاملوا كأن مفيش حاجة.,Negative,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0380,هعرف إن التحليل طلع إزاي، هيوصلني إشعار؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Validation
+EG-0381,تصحيح قراءة العداد تم بسرعة والمبلغ اتعدل.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0382,الوجبة طعمها مختلف عن المكتوب في المنيو، وكمان مالحة جداً.,Negative,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0383,السعر كان واضح ومناسب طول الرحلة.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0384,هل الوجبة دي متاحة من غير صوص حار؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0385,التطبيق بيهنج كل ما أفتح صفحة الطلبات.,Negative,Egyptian Arabic,AI_draft,App or software,Test
+EG-0386,لو حولت دلوقتي، الطرف التاني هيستلم امتى؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0387,الفني وصل في المعاد وصلح العطل بسرعة.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0388,المندوب اتصل قبل الوصول وسلم الطلب عند الباب.,Positive,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0389,السعر زاد فجأة عند الدفع من غير توضيح.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0390,كل يوم بالليل نفس الحكاية، الإنترنت يقع واجتماعاتي تبوظ.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0391,لو رجعت للدكتور بعد أسبوع، هدفع كشف جديد؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0392,مش عارف أتابع ولا درس للآخر، التحميل بيقف طول الوقت.,Negative,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0393,السواق وصلني من غير ولا مكالمة، اللوكيشن كان مظبوط.,Positive,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0394,أخيراً مبقاش فيه تعليق، السرعة اتحسنت جداً.,Positive,Egyptian Arabic,AI_draft,App or software,Train
+EG-0395,أقدر أتحكم في نوع الإشعارات من الإعدادات؟,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0396,الدبوس على الخريطة كان في شارع تاني خالص، والسواق راح هناك.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0397,الصيانة كانت سريعة ومحترمة، والمشكلة اتحلت من أول زيارة.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0398,فيه رقم أكلمه أسأل عن البلاغ اللي قدمته؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0399,فيه أخطاء واضحة في تصحيح التكليف، والاعتراض بتاعي متساب من غير رد.,Negative,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0400,فيه أي مصاريف زيادة غير اللي مكتوب في الموقع؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0401,السواق لغى الرحلة بعد ما استنيته وقت طويل.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0402,إيه الباقات الإضافية اللي ممكن أشترك فيها على نظامي؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0403,إزاي أستعيد كلمة السر لو نسيتها؟,Neutral,Egyptian Arabic,AI_draft,App or software,Train
+EG-0404,زر الحفظ مش شغال وضاع كل اللي كتبته.,Negative,Egyptian Arabic,AI_draft,App or software,Test
+EG-0405,هل سعر الرحلة بيظهر قبل تأكيد الحجز؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0406,التجديد سهل جداً، دوسة واحدة والباقة اشتغلت.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0407,هل المحاضرات المسجلة متاحة للتحميل؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0408,الصوت في المكالمات بقى نقي، والشبكة مستقرة طول اليوم.,Positive,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0409,الحجز اتأكد في دقايق، والتواريخ والأسعار كلها مظبوطة.,Positive,Egyptian Arabic,AI_draft,Hospitality or local service,Train
+EG-0410,فاتورة الكهرباء أعلى بشكل غريب من الشهر اللي فات.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0411,التنبيه بيجيلي بعد المعاد ما يعدي، فبقيت بتأخر على كل حاجة.,Negative,Egyptian Arabic,AI_draft,App or software,Train
+EG-0412,عجبني إن المدرب اهتم يشرحلي أخطائي واحدة واحدة.,Positive,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0413,ممكن أحرك مكان الركوب على الخريطة بعد ما السواق يقبل الرحلة؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0414,الفيديوهات بتقف كل شوية ومش قادر أكمل الدرس.,Negative,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0415,المندوب محترم وملتزم، بلغني إنه قرب وسلمني الطلب بإيده.,Positive,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0416,المنتج ده بييجي بالأسود؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0417,التحويل بين البنوك بيوصل في نفس اليوم ولا بياخد وقت؟,Neutral,Egyptian Arabic,AI_draft,Banking or digital payment,Validation
+EG-0418,الشهادات بتطلع على طول ولا بتاخد وقت بعد آخر محاضرة؟,Neutral,Egyptian Arabic,AI_draft,Education or training,Validation
+EG-0419,قعدت ساعة أكتب وفي الآخر الحفظ ما اشتغلش وكله اتمسح.,Negative,Egyptian Arabic,AI_draft,App or software,Test
+EG-0420,الفاتورة مفصلة كويس وسهل أفهم اتحاسبت على إيه.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0421,بقيت عارف الأوردر وصل لفين من غير ما أسأل، بفضل الإشعارات.,Positive,Egyptian Arabic,AI_draft,App or software,Validation
+EG-0422,الإنترنت ثابت طول اليوم وبقدر أشتغل من غير انقطاع.,Positive,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0423,هو الإنترنت فيه عطل في المنطقة كلها؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0424,كتبت العنوان مظبوط، والتطبيق ودّى السواق لمكان بعيد عني.,Negative,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0425,إيه لازمة الإشعارات لو بتوصل بعد ساعة؟ فاتني معادين بسببها.,Negative,Egyptian Arabic,AI_draft,App or software,Train
+EG-0426,لو جيت متأخر بالليل، هلاقي حد في الاستقبال؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0427,إزاي أتابع حالة بلاغ عطل الإنترنت؟,Neutral,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0428,المبلغ رجع لحسابي بسرعة بعد إلغاء العملية.,Positive,Egyptian Arabic,AI_draft,Banking or digital payment,Train
+EG-0429,الإشعارات بتوصل متأخر وبتفوتني المواعيد.,Negative,Egyptian Arabic,AI_draft,App or software,Train
+EG-0430,المعاد اتأكد قبل الزيارة والدكتور استقبلني في الوقت المحدد.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0431,محدش بلغني إن العيادة ملغية، ونزلت مشوار على الفاضي.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0432,التطبيق بيقول السعر الأول ولا بيتحسب في آخر الرحلة؟,Neutral,Egyptian Arabic,AI_draft,Transport or ride-hailing,Train
+EG-0433,هل الدكتور متاح للحجز يوم الخميس؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0434,كل ما أفتح الحساب ألاقي التحليل لسه ما نزلش، مع إن معاده عدى.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0435,صفحة الطلبات مش بتحمّل خالص، بتفضل معلقة لحد ما أقفل التطبيق.,Negative,Egyptian Arabic,AI_draft,App or software,Test
+EG-0436,هل في باقة إنترنت إضافية متاحة على الخط؟,Neutral,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0437,الشبكة بتقطع عندي كل يوم والمكالمات بتقع من غير سبب.,Negative,Egyptian Arabic,AI_draft,Telecom service,Train
+EG-0438,المحصل كتب قراءة غلط، والفاتورة جت أعلى من استهلاكي.,Negative,Egyptian Arabic,AI_draft,Utilities or home internet,Train
+EG-0439,الصوص الحار ده أساسي في الوجبة ولا ممكن يتشال؟,Neutral,Egyptian Arabic,AI_draft,Food delivery,Train
+EG-0440,متوسط وقت الانتظار بعد المعاد بيكون قد إيه؟,Neutral,Egyptian Arabic,AI_draft,Healthcare appointment,Test
+EG-0441,فتحت الشحنة لقيت المقاس مختلف خالص عن اللي حددته.,Negative,Egyptian Arabic,AI_draft,E-commerce or product review,Train
+EG-0442,استلمت الشهادة من غير أي تأخير ومن غير أخطاء.,Positive,Egyptian Arabic,AI_draft,Education or training,Train
+EG-0443,الفيديوهات بتشتغل بسلاسة وجودة الصوت ممتازة.,Positive,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0444,بسبب غلطة في تسجيل البيانات ضيعت ساعة بعيد نفس الخطوات.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0445,مريح إن الأسعار مكتوبة من الأول ومفيش مفاجآت.,Positive,Egyptian Arabic,AI_draft,Healthcare appointment,Test
+EG-0446,مواعيد استقبال العملاء عندكم إيه؟,Neutral,Egyptian Arabic,AI_draft,Hospitality or local service,Test
+EG-0447,دفعت عشان أتعلم الأدوات الجديدة ولقيت الشرح كله على حاجات بطلت تتستخدم.,Negative,Egyptian Arabic,AI_draft,Education or training,Test
+EG-0448,اتحاسبت على الكشف بزيادة عن المعلن، ومحدش قال السبب.,Negative,Egyptian Arabic,AI_draft,Healthcare appointment,Train
+EG-0449,إلغاء المحاضرة قبلها بخمس دقايق ده مش مقبول، كنا مرتبين يومنا عليها.,Negative,Egyptian Arabic,AI_draft,Education or training,Validation
+EG-0450,هدفع حاجة زيادة للتوصيل ولا ده السعر الكلي؟,Neutral,Egyptian Arabic,AI_draft,E-commerce or product review,Train

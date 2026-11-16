@@ -6,13 +6,16 @@ SentiLingo is a five-week capstone project that will classify customer feedback 
 
 | | |
 |---|---|
-| **Current status** | Primary datasets approved; the manual acceptance audit and Dataset v1 are next |
+| **Current status** | Egyptian synthetic dataset v1 frozen; first Egyptian-only Streamlit demo wired to the validation-leading baseline |
 | **Planning date** | 2 November 2026 |
 | **Final presentation** | 4 December 2026 |
 | **Repository** | https://github.com/AhmedMoenes/SentiLingo |
 | **Documentation** | [Project documentation PDF](docs/SentiLingo_Project_Documentation_Parts_1-5.pdf) |
 | **Presentation package** | [Concept presentation, editable deck, and illustration video](presentation/README.md) |
 | **Dataset register** | [Selected sources, acceptance checks, and ownership](docs/dataset-source-register.md) |
+| **Egyptian dataset card** | [Dataset v1, provenance, checks, and limitations](data/egyptian-arabic-gold/README.md) |
+| **First baseline report** | [Egyptian validation results and interpretation](docs/egyptian-baseline-v1.md) |
+| **Product and hosting plan** | [Current screens, final target, and deployment options](docs/product-and-hosting-plan.md) |
 
 ## Problem statement
 
@@ -52,24 +55,15 @@ Franco-Arabic and other Arabic dialects are outside the core release. Mixed Arab
 - [x] Stakeholder Analysis and role-based RACI
 - [x] Database Design - minimal experiment and model registry
 - [x] UI/UX Design - multi-page dashboard information architecture and wireframes
-- [ ] Dataset source register, licence review, label mapping, and data card
-- [ ] Reproducible preprocessing and frozen train/validation/test splits
-- [ ] Dummy, Naive Bayes, Logistic Regression, and Linear SVM baselines
+- [ ] Complete English and MSA source acceptance and the three-language data card
+- [ ] Complete unified preprocessing and frozen train/validation/test splits for all three varieties
+- [x] Freeze the reviewed Egyptian synthetic dataset v1 and document its provenance
+- [x] Run Egyptian-only dummy, Naive Bayes, Logistic Regression, and Linear SVM validation baselines
 - [ ] XLM-R advanced model and controlled optional comparison
 - [ ] Validation leaderboard and final test report
 - [ ] Error analysis and representative predictions
-- [ ] Streamlit application and clean-environment test
+- [ ] Complete three-language Streamlit application and clean-environment test (Egyptian-only slice wired)
 - [ ] README, model card, final documentation, presentation PDF, and video demonstration
-
-## Team
-
-- احمد مؤنس احمد عبدالفتاح
-- نوران ناصر جلال سيد
-- محمد محمود محمد عبدلله عياد
-- احمد اشرف سامى فريد
-- رضوه أشرف جمعه مهدي
-
-Work ownership will be recorded in the project plan and GitHub issues. Each deliverable should have one owner, one reviewer, and visible evidence of completion.
 
 ## Planned repository structure
 
@@ -83,7 +77,20 @@ Work ownership will be recorded in the project plan and GitHub issues. Each deli
 └── tests/          # Automated checks for preprocessing, data leakage and prediction behaviour
 ```
 
-The application and model implementation folders currently contain placeholders. Source code will be added only after the planning, dataset, and interface contracts are approved.
+The Egyptian dataset freeze, first baseline, and an Egyptian-only Streamlit product slice are implemented. The full multilingual training pipeline and final application are still planned.
+
+## Run the current demo
+
+Create a Python 3.14 environment, install `requirements.txt`, then run from the repository root:
+
+```bash
+python -m pip install -r requirements.txt
+python -m streamlit run app/streamlit_app.py
+```
+
+The app fits the selected small baseline from the frozen Egyptian Train split at startup and caches it. It uses no database and stores uploaded results only in the current session. English and MSA predictions are not available yet. See the [product and hosting plan](docs/product-and-hosting-plan.md) before deploying publicly.
+
+The code is divided by purpose: `src/product_model.py` owns frozen-data checks and prediction; `src/train_egyptian_baselines.py` compares models; `app/csv_io.py` validates and exports batches; `app/pages.py` renders screens; and `app/streamlit_app.py` starts the app. Run the focused checks with `python -m unittest discover -s tests -v`.
 
 ## Working rules
 
@@ -106,8 +113,9 @@ The build script uses Google Chrome or Microsoft Edge in headless mode and PyMuP
 
 ## Current limitations
 
-- No trained model, dataset build, or application is committed yet.
-- The English licence evidence, 90-example manual audit, prepared dataset, and frozen splits remain incomplete.
+- The Egyptian-only validation result is from synthetic, AI-drafted text reviewed by one project owner. It is not an estimate of real customer-feedback performance.
+- English licence evidence, MSA acceptance, and a unified three-language dataset and evaluation remain incomplete.
+- The Egyptian Test split is reserved and has not been evaluated.
 - The exact submission deadline, and whether Azure or BiLSTM is mandatory, still require instructor confirmation.
 - Performance claims will not be made until reproducible evaluation results exist.
 

@@ -222,7 +222,7 @@
 <table class="compact">
   <thead><tr><th style="width:5%">ID</th><th style="width:33%">Risk</th><th class="c" style="width:9%">Level</th><th style="width:53%">Mitigation</th></tr></thead>
   <tbody>
-    <tr><td class="id">R1</td><td>Too little labelled Egyptian-dialect customer feedback</td><td class="c"><span class="pill lvl-h">High</span></td><td>Combine several public Arabic sources; label a small gold set by hand; report the dialect slice separately</td></tr>
+    <tr><td class="id">R1</td><td>Too little labelled Egyptian-dialect customer feedback</td><td class="c"><span class="pill lvl-h">High</span></td><td>Use the reviewed 450-record Egyptian Arabic synthetic v1 for capstone experiments; disclose its provenance and report Egyptian results separately</td></tr>
     <tr><td class="id">R2</td><td>A dataset is withdrawn or has a restrictive licence</td><td class="c"><span class="pill lvl-h">High</span></td><td>Check licences in week 1; keep backup sources; commit download scripts, not raw data</td></tr>
     <tr><td class="id">R3</td><td>Limited GPU memory, hosted-GPU quota or interrupted sessions</td><td class="c"><span class="pill lvl-h">High</span></td><td>Use local CPU for classical work, local GPU for smoke tests and inference, hosted GPU for main runs, small batches and saved checkpoints</td></tr>
     <tr><td class="id">R4</td><td>Data leakage: duplicates across splits, or preprocessing fitted on all data</td><td class="c"><span class="pill lvl-h">High</span></td><td>De-duplicate before splitting; scikit-learn Pipelines fitted on training data only; frozen test set</td></tr>

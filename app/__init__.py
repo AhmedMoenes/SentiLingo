@@ -1,0 +1,1 @@
+"""SentiLingo user interface."""

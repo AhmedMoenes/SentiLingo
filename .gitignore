@@ -12,13 +12,14 @@ venv/
 env/
 .env
 .env.*
+.streamlit/secrets.toml
 *.pem
 *.key
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Data (download scripts and the data card are committed; the data itself is not)
+# Raw third-party data stays local; the reviewed synthetic Egyptian release is tracked
 data/raw/
 data/interim/
 data/processed/

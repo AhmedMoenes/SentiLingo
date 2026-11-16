@@ -1,0 +1,28 @@
+{
+  "version": "egyptian_v1",
+  "frozen_at_utc": "2026-11-16T11:40:42.317466+00:00",
+  "source_file": "data/egyptian-arabic-gold/egyptian_sentiment_draft.csv",
+  "source_sha256": "450453813f200ba315fdfb982ff484dfebf79d4d57a4a171a04a91eae160d39e",
+  "release_file": "data/egyptian-arabic-gold/egyptian_v1.csv",
+  "release_sha256": "921356850105dc37ef0b07cdcf18e9d20c8fa2e9f360cca29023aeeb2e425ce0",
+  "review": "450 rows marked Approved with reviewed labels in the owner-maintained source CSV; no independent review is claimed",
+  "provenance": "AI-drafted synthetic customer-feedback messages",
+  "record_count": 450,
+  "label_counts": {
+    "Negative": 150,
+    "Neutral": 150,
+    "Positive": 150
+  },
+  "split_counts": {
+    "Test": 72,
+    "Train": 315,
+    "Validation": 63
+  },
+  "near_duplicate_cross_split_pairs_at_0_88": [],
+  "split_policy": "Preserved owner-reviewed split assignments; exact duplicates excluded and close cross-split pairs inspected algorithmically",
+  "limitations": [
+    "Synthetic language and repeated phrasings",
+    "No real customer traffic in this release",
+    "Original situation groups cannot be recovered reliably after owner rewrites"
+  ]
+}
